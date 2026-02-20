@@ -1,0 +1,232 @@
+Neo Ryu-X Moves List, Updated for 5/21/06
+Current Progress - 100% 
+
+Note: It's VERY recommended that you make a clean install for Ryu-X.  This is in no way compatible with the old one, only 3 files will be overwritten when you just move them.
+
+Note 2: Anything regarding Ryu-X is usable.  Host him anywhere you want!  Use his code (But I hope it's to learn to effectively code, yourself O_O)!  Use his sounds!  Just at least mention me somewhere, if you can ;_;.
+
+The exception to this clause is his sprites.  Actually, I can't really stop you from using them; but I strongly discourage it.  A lot of them are edited sprites taken with permission from other creators of old and I have totally lost track of which ones were ripped and which ones were edited.  So basically, you're allowed to use:
+
+ -Any of Ryu's sprites that were ripped.  Basically, if he has that animation in MvC1 or MvC2; feel free to do whatever you'd like with it ^_^.
+
+ -Any of the sprites -I- edited or created.  This would be the messages for his comboes.  I'm certain I made some of the RYU sprites in the SFF, but see above.  I have no idea what's mine or what's Ryulee's any more :P.
+
+If the sprite falls into neither of those two categories, it's probably not mine and probably shouldn't be used.
+
+Neo Release 3b:
+ -Ryu is no longer clunky and slow like a mofo O_o.
+ -Tweaked various hitvels.
+ -Inverted throws?  Whoops!  Fix'd.
+ -Killed a stray movecontact = 1 in the launcher state.  This means you'll actually be able to chain it into the super jump.  Wow!
+ -Denjin Hadoken charge time lowered to a fairly reasonable level for fast-paced play.  I wondered how anyone could ever get off a max Denjin in a real match with the way it was :P.
+
+Neo Release 3:
+ -Combo Tweaks GALORE.
+ -All Guard Push problems fixed.
+ -Standing Y can now cancel into a Hop Kick like it's supposed to.
+ -Dragon Punch underwent major changes.
+ -Shin Shoryuken underwent major changes as well.
+ -Better quality super pause portrait.
+ -Velocity tweaks for many moves.
+ -Required Anims are fixed up.  No more odd positions when Ryu flies up X_x.
+
+Neo Patch Release 2.5:
+ -Tweaked his walking and jumping speed, should be closer to MSH vs. SF now.
+ -Hurricane Kicks were tweaked, to be much more accurate (Now blockable!).
+ -Some of the attr for the hitdefs were off.  Fixed.
+ -Aerial Raves were redone, just as they were for Ken-X.  Completely new aerial rave system, and much, much more accurate.
+ -Added Afterimages to the super moves (finally)
+ -Finally got a new (and much better looking) super background, thanks to Big Eli King :D.
+
+Neo Release 2:
+ -You can now Guard Push Ryu away while he's performing Shinkuu Hadoken and Messatsu Gou Hadou.
+ -Speaking of that, major tweaks made to the Guard Push.
+ -Made some tweaks here and there.
+ -Fixed the hurricane kick inaccuracy (You should be able to get ctrl after it) and gave Messatsu Gou Shoryu the invincibility for most of the first Dragon Punch.
+ -Fixed an inaccuracy in the Collarbone Breaker.
+ -Fixed a bug where you didn't need 1000 power to use the Right Hook Alpha Counter.
+ -Added the Tenma Kuujin Kyaku and the Shin Ten Kuujin Kyaku to the Evil Mode.
+ -Fixed the Alpha Counters.  Now Ryu will grunt properly during an Evil mode Alpha Counter.
+ -Rewrote the Recovery Roll, fixing the Rolento bug and making it more accurate in general.
+ -Replaced the old Ken jumping away frames with some new edited frames by CPoC!  Now his hairstyle doesen't magically change when he jumps off :P.
+ -Added the SF3/NeoPocket SvC style special intro vs. Ken-X!
+
+Major Changes from the Original Ryu-X, both sprite-wise and gameplay:
+ -Full CPS2 Animation (Some areas, like the standing medium kick, were improvised because the CPS2 'quality' animation was 2 frames long :P)
+ -Exact (or close) Arcade Ticks.
+ -MvC Palette Style
+ -All MvC Voices and Sounds
+ -All of his gameplay has been completely revamped in the same fashion as Ken-X, including his aerial raves.
+ -Added Burst Mode, which affects most all his specials and supers.  Some in little ways, others in big ways.
+ -Gave him his MvC landing lag, to balance him out compared to Ken (since Ken's dragon punches are supposed to be better.)
+ -Palette based Evil Ryu mode, it's not especially great, but it's the traditional Evil Ryu which is now with a VS. series flair.
+ -No more commonryu.cns, so all those bugs concerning compatibility with the newest MUGEN are gone.  
+
+
+Commentary:
+Ryu-X was the first and the worst of my characters :P.  To add to that, he wasn't even created from scratch, but modified from Mugenite's SFA2 Ryu (with permission).  Since I updated Ken-X, I decided I needed to revamp this...er...character.  Unfortunately, there was a problem: I didn't even wanna GO into this character's code.  It wasn't anywhere near optimized and not the easiest to navigate.  Oh, and it also didn't help that Ryu-X's palette was pure hell and ruined everything I used for it :P.  So I did the natural thing.  I took my latest Ken-X and used THAT as a base instead, and just reripped Ryu's sprites from Xmen vs. SF. 
+
+Anyways, this is a movelist for Ryu.  Despite the fact that he already has one.  Yah, pretty pointless don't you think?  Even better, just about everyone knows Ryu's moves anyway.  I have no life, so i'm gonna list em all anyway. -.-
+
+
+Normal Attacks:
+
+>A - Short Kick
+>B - Forward Kick
+>C - Roundhouse Kick
+>X - Light Punch
+>Y - Strong Punch
+>Z - Fierce Punch
+>Forward + Y - Collarbone Breaker
+>Forward + B - Hop Kick
+>Forward + Z or Back + Z- Throw (Ryu just throws the opponent over the top of his head.  It's a classic.)
+>(while airborne) Forward + Z or Back + Z- Air Throw (Ryu's only air throw, can only hit the enemy if he's in the air too)
+>Forward + C or Back + C- Kick Throw (Ryu grabs the enemy, and flings him away with a ground throw.  Whee.)
+>Down, Up - Super Jump! (can move in the air during this)
+>Any Two Punches (while guarding) - Guard Push (This pushes the enemy back during a guard, and allows you to get out of tight situations.  Can be done in the air, too.)
+>Down, Downback, Back, Any punch/kick (when falling) - Recovery Roll (This allows for a quick recovery from falling, giving you plently of time to kick the opponent in their head!)
+
+>Start - Taunt (Ryu randomly uses two different taunts when you push start.  Taunt 1 - Oh, the famous tightening the gloves.  It's dull, but it works.  Taunt 2 - Ryu's MvC Taunt!)
+
+
+- Burst Mode Only Basics -
+
+>Forward + Z - Right Hook (Ryu thrusts his arm forward, and performs a hook!  How's that for style?  It also has other uses, despite it's horrid range...)
+
+
+- Evil Ryu Only Basics -
+
+>Forward + Y - Zugai Hassatsu (It's the Collarbone Breaker, only done with a lot more skill.)
+
+Specials:
+
+>D, DF, F, any punch - Hadoken (Hadoken!  Yeah!  Fireball!  Um, anyways, it can be done in the air too.  Pushing X, Y, or Z determines the fireball's speed.)
+>Forward, Down, DownForward, X,Y or Z - Shoryuken (The ever famous dragon punch.  Pushing X, Y, or Z determines how high Ryu can fly, and how high the enemy flies upon impact >:).  Can be done in the air.  Since unlike Ken, Ryu doesen't practice this, it's got some major ending lag.)
+>B, DB, D, DF, F, any punch - Red Hadoken (It does a little bit more damage, and makes the enemy turn red when it hits them.  Whoo.  Well, it makes them fall too.  Can be done in the air, as well.)
+>D, DB, B, any kick - Tatsu Maki Senpuu Kyaku (AKA, Hurricane Kick.  Pushing A, B, or C determines how many hits Ryu dishes out with this.) 
+>(While blocking)B, DB, D, any punch - Alpha Counter Shoryuken (Yep, Ryu had Alpha Counters in MvC...well...not really, but it's one of his cooler features, so I didn't want to remove it.  Ryu blocks, and counters with a powerful Shoryuken, at the hefty cost of one level of the super bar.)
+>(While blocking)B, DB, D, any kick - Alpha Counter Trip (Ryu's second Alpha Counter is a lot less flashy, but very practical.  Stop the opponent with a well-placed trip!)
+>D, DF, F, start - Hadoken?! (Dust kicks up off the ground, Ryu prepares his chi, then...?  Where's the fireball?!  Ryu faked you!  Ha!)
+
+
+- Burst Mode Only Specials - 
+
+>D, DF, F, any punch - Hadoken (Holy old school!  These are the classic SF2 fireballs.  Mix up the speeds, and create the ultimate fireball fight.)
+>B, BD, D, DF, F, any punch - Red Hadoken (See above.)
+>F, D, DF, any punch - Shoryuken (No differen't from it's normal variation in the least.)
+>D, DB, B, any kick - Tatsu Maki Senpuu Kyaku (Ryu now uses his Dan-like Tatsumaki from SF EX+A.  It has multiple attacks, so keep pressing the button you used to execute it for more hits!  Up to 3 differen't attacks are usable.)
+>D, DF, F, start - Hadoken?! (Same as normal mode's.)
+>(while blocking) Fwd+Z - Alpha Counter Hook (There's a special burst mode Alpha Counter involving the Right Hook.  Despite how it may seem useless...why not experiment with it?  You'll see it's true use soon enough.)
+
+
+- Evil Ryu Only Specials - 
+
+>D, DF, F, any punch - Gou Hadoken (It's Hadoken, but now with the power of DARKNESS!)
+>F, D, DF, any punch - Gou Shoryuken (It's a flaming dragon punch with the power of destruction, and...of course, DARKNESS!)
+>B, DB, D, DF, F, any punch - Shakunetsu Hadoken (It's not the flaming fireball we've come to know and love, because sadly, it's been consumed by DARKNESS!)
+>D, DB, B, any kick - Tatsu Maki Senpuu Kyaku (Ok, i'll stop with the darkness stuff.)
+>F, D, DF, any two punches or kicks - Asura Senkuu/Forward (A forward teleport.  Punch buttons are long range, kick buttons are short range.)
+>B, D, DB, any two punches or kicks - Asura Senkuu/Back (A backward teleport.  Punch buttons are long range, kick buttons are short range.)
+>D, DF, F, any kick (in the air) - Tenma Kuujin Kyaku (Evil Ryu has yet to master this move, since he can't quite keep moving when he hits the enemy, and bounces off, but...)
+>D, DF, F, any kick (while rebounding from Tenma Kuujin Kyaku) - Shin Ten Kuujin Kyaku (The lack of skill is simply a ruse on Ryu's part.  He can do this move just fine, and it always crosses up.  Both Kuujin Kyaku's are capable of hitting the opponent while they're lying down, too.)
+>D, DF, F, start - Hadoken?! (Same as the other mode's.)
+
+
+Supers:
+
+>D, DF, F, any two punches - Shinkuu Hadoken (Ryu fires a LARGE beam at his opponent.  Can be done in the air too!  Roll on those buttons to add hits to the beam!)
+>F, D, DF, any two punches - Shin Shoryuken (One of Ryu's most damaging attacks.  If it doesen't touch the enemy for the first hit, Ryu decides to do a normal Shoryuken instead, only it hits around 8 times.  When it DOES hit, that is.)
+>D, DB, B, Any two kicks - Shinkuu Tatsu Maki Senpuu Kyaku (A really strong hurricane kick.  Not much else to say...)
+>D, DB, B, Any two punches - Denjin Hadoken (Ryu builds up all of his chi, now so powerful he's able compress it into a more reasonable fireball.  As he builds it up, you can hold any punch to help him accumulate his chi.  When it builds up to max, Ryu will flash.  Let go to make the ultimate fireball fly, well...not really.  It's the ultimate fireball to kill turtles with, though..as it's true power shines...when guarded!)
+
+
+- Burst Mode Only Supers - 
+
+>D, DF, F, any two punches - Shinkuu Hadoken (Holy old school (again)!  What's this?  A five hit fireball, slightly bigger than the normal hadokens?  Can't get better than that!  Bwaha!)
+>D, DB, B, any two kicks - Shinkuu Tatsu Maki Senpuu Kyaku (Not -exactly- the same as it's normal rendition, but pretty close.  Also usable in the air!)
+>D, DB, B, any two punches - Denjin Hadoken (Way different.  It's purpose is still to counter turtlers, but it goes about this a differen't way.  It's unblockable.  No, it does not do anywhere near the amount of damage Shinkuu Hadoken does, but a fully charged Denjin will do good damage and dizzy the opponent.)
+>D, DF, F, any two kicks - Ryu's Rave (At first glance, this may seem like your everyday charge super.  It's not.  It could be considered practically a whole mode on it's own.  The charge attack, if hitting, stuns the opponent, and now it's a game of comboes.  For a limited time, you're free to combo whatever you like, the only limits being: a new timing system, you can't combo the same attack twice in a row, and no crouching/jumping attacks.  You can use modified versions of Ryu's main specials, and even two modified versions of his supers [Be aware that it takes a level of super meter to use one still]!  To cut down on the cheese, this is extremely difficult to connect in a normal game.  It's beginning lag and missing lag is absolutely horrible.  Using it in team battle might be a bit buggy, but to remedy this, the opponent will recover after a certain time if you take too long performing the next hit, and if s/he does, Ryu is guard crushed.  The same goes for hitting Ryu's target away.)
+
+
+- Evil Ryu Only Supers - 
+
+>D, DF, F, any two punches (Ground) - Messatsu Gou Hadou (Shinkuu Hadoken only with the power of-...Oh, alright.  I'll stop that now.)
+>D, DF, F, any two punches (Air) - Tenma Gou Shinkuu Ha (Ryu holds his arm forward, and then begins to throw many, MANY fireballs straight forward while floating.  It's not as useful as Tenma Gou Zankuu, but unlike that...you can add more fireballs by button mashing.  Tenma Gou Zankuu is just not Ryu's style anyway.)
+>D, DB, B, any two kicks - Shinkuu Tatsu Maki Senpuu Kyaku (Ryu spins so fast he nearly floats up like a helicopter!  Similar to the Burst Mode Shinkuu Tatsumaki, only much, much faster.)
+>D, DF, F, any two kicks - Messatsu Gou Shoryu (A triple flaming dragon punch.  Can you say Shoryureppa?)
+>Weak Punch, Weak Punch, F, Medium Punch, Strong Punch - Shun Goku Satsu (The Raging Demon.  No, this isn't a special or custom one.)
+
+
+What the hell is Burst Mode?
+After putting Burst Mode in Ken and liking the results, I decided that Ryu deserves the same treatment.  No, this does NOT mean that Ryu's Burst Mode is similar to, or even exactly the same as Ken's.  Ryu's Burst Mode reflects his own style of fireballing.  
+
+>D, DF, F, z+c - Burst Mode
+
+You can return to normal mode through the same means.  If you'd like a twist in your fighting style that's a differen't than the usual Ryu, turn to Burst Mode.  Ryu's current mode is reset between fights, but not between rounds.
+
+
+Special Notes:
+Now, a small session on Aerial Raves.  If you haven't played any Capcom fighter past Marvel Super Heroes, you probably don't know what these are :P.  In order to use an Aerial Rave, you must use a launcher move to launch the enemy into the air, and then jump after them, you will automatically super jump.  Perform any combo you like, timing's the only skill needed.  Ryu's launcher move is his crouching Fierce Punch.  Experiment with this, cause Aerial Raves rock, hands down.  Also, Ryu can do MvC style super cancels, like canceling to a Shinkuu Tatsu Maki when you're still doing the ground half of Shin Shoryuken.
+
+
+Uwaa!  There's a female Ryu in the .sff!
+A plea to anyone considering Demitri!  For Midnight Bliss to achieve it's full potential, we had to agree on a set of animation numbers using the Midnight Bliss sprites.  For those who have no idea what I mean: It's a super where Demitri turns the men into women for his personal harem (or if you're a woman he does...something) and sucks their life away.  The two animation numbers i've placed the Midnight Bliss set in are:
+
+-Animation 5132 (Midnight Bliss Curse - Victim standing there in new form looking dazed)
+-Animation 5133 (Victim when lifted, and life is sucked out)
+
+It'd be great if people could use this to make a Demitri that's true to the original ^_^.
+
+
+Palettes:
+default.act - Ryu's basic palette
+lightblue.act - A light blue mix ensemble
+alpha.act - Liked Ryu's SF Alpha gi better?  Here you go.
+sfa3tan.act - The tan palette in SFA3
+sf2grey.act - Ryu's old Street Fighter 2 grey palette.
+sfa3grey.act - Ryu's SFA3 X-ISM Palette.
+;These are all evil Ryu palettes, selectable by holding start, choosing these makes you Evil Ryu.
+>evildefault.act - Ryu has been consumed.  All is lost.
+>evilakuma.act - Ryu matches Akuma's gi and skin tone, TWO DEMONS IN ONE!
+>evildarkblue.act - A Dark Blue ensemble, with just a touch of dark hadou...
+>evilken.act - Paying homage to one excellent evil shoto.  COME ON!
+>evilshinryu.act - What Ryu would look like if he stole Shin Akuma's Gi and spraypainted it.
+>evilsfa3.act - Without the proper colors, I tried to recreate the SFA3 palette...and failed!
+
+
+Things left to work on:
+>Pending...
+
+
+Special Thanks:  
+>I thank Capcom.  Why?  They made Ryu, of course!
+>I thank Mugenite for his Ryu was made into the original Ryu-X.
+>I thank Delita for everything he's done for me ^_^.  Beta tested, helped get timings, he's just an awesome guy :D.
+>I thank Jin Kazama, whose Cammy taught me how to create Aerial Raves.
+>I thank Mappy!  Mappy's Kojiroh Sanada showed me how to use a var to make a charging move after a command!  You rock Mappy! 
+>I thank Necromancer, a lot.  He gave me a lot of coding support, which resulted in the guard push, the AI and the button jamming feature!
+>I thank VK and Tenebrous whose Gouki helped me fix up some physics. 
+>I thank all the people at the MUGEN Dev and Being Forum.  I couldn't have done a lot of things without their support and advice!
+>I thank Sunboy who helped me out with advice.
+>I thank Mr.Karai, whose MvC effects I used, mostly from his Jin.
+>I thank Majere, whose A-ko and B-ko showed me a way to fix all my Hyper Combo Finish troubles ^_^.
+>I thank Sorrowedge for his awesome tech hit code ^_^.
+>I thank BBHood, CharlzN64, and VinceJ18!  They got some MvC voice quotes for me, which were used in old Ryu-X and i'm grateful for that!
+>I thank Tercero for his MvC falling code.  It helped me out ^^.
+>I thank Jeremy Lee and PiouPiou a lot, because I used quite a bit of sprites that I couldn't get from Xmen vs. SF from Ryulee (with permission).  Thanks! 
+>I thank Camrat, whose Anita has basically near-perfect air comboes, which helped me learn how to make better ones, myself..
+>I thank Psyborg, whose Roll has near-perfect air comboes as well...and was the perfect example to finally make an air combo system i'm satisfied with.
+>I thank MystikBlaze, who let me use his edited straight air fireball frames (for the Evil Ryu portion) and whose code I referenced for making the dust trail for a fireball.  Thanks!
+>I thank Mattasaur, who allowed me to use a frame from his Evil Ryu's Dash that I was missing.  Thanks!
+>I thank Ragnarok Nemo, since I modified his dizzy code for the Burst Denjin Hadoken.  Thanks!
+>I thank the Clown Prince of Crime for his edited sprites used in the Midnight Bliss super (see 'Uwaa, there's a female Ryu in the .sff!' section) and the intro with Ken/Sean!  Thanks ^_^.
+>I thank BlacKnight, for introducing me to the Rolento bug.  Note: Use Sysvars in custom states, not variables X_x.
+>I thank Big Eli King, whose Peach's Alpha Charge BG I used.  Thanks!
+>I thank OneSecondAgo for his kindness in hosting Ryu for me while VFXMUGEN is down ^^.
+
+I couldn't have done it without them ^_^.  There ya go.
+
+
+Ok, Ok, REAL Final Note: These are some things I need help with, any help can be appreciated.
+
+>Bugs: Pending :P.

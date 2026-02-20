@@ -1,0 +1,32 @@
+; Definition file for Neo Ryu-X
+; Contains all the filenames needed for the character
+
+; Player information
+[Info]
+name = "Ryu-X"        ;Name of character
+displayname = "Ryu" ;Name of character to display
+author = "LimitedMoon"         ;Character author name
+pal.defaults = 1,2,3,4,5,6      ;Default palettes in order of preference
+
+; Files for the player
+[Files]
+cmd     = ryu.cmd   ;Command set
+cns     = ryu.cns   ;Constants
+st      = ryu.cns   ;States
+stcommon = common1.cns ;Common states
+sprite  = ryu.sff   ;Sprite
+anim    = ryu.air   ;Animation
+sound   = ryu.snd   ;Sound
+pal.default = default.act ;Palettes (can have up to 12)
+pal1    = default.act  
+pal2    = aqua.act
+pal3    = sf2grey.act
+pal4    = sfa3grey.act
+pal5    = sfa3tan.act
+pal6    = alpha.act
+pal7    = evildefault.act
+pal8    = evilakuma.act
+pal9    = evildarkblue.act
+pal10   = evilken.act
+pal11   = evilshinryu.act
+pal12   = evilsfa3.act
